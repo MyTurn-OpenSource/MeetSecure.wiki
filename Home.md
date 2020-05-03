@@ -1,4 +1,4 @@
-Welcome to the MeetSecure wiki!
+MeetSecure for risk avoidance
 
 MeetSecure is a contagion containment application (app) allowing risk avoidance, as opposed to just the diagnostic confirmation offered by contact-tracing apps. That is, users can preempt an encounter based upon the risk of infection as estimated by the app. MeetSecure provides warnings of social distancing violations that may expose the user to health threats. 
 
